@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Halls </title>
+  <style>
+    body { font-family: 'Segoe UI'; padding: 20px; background-color: #f9f9f9; direction: rtl; }
+    h1 { color: #003580; }
+  </style>
+  <style>
+    button {
+  background-color: #2a8292;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+}
+
+button:hover {
+  box-shadow: 0 0 15px #2a8292;
+}
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f4f4;
+            direction: rtl;
+            padding: 20px;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        table {
+            width: 95%;
+            margin: auto;
+            border-collapse: collapse;
+            background-color: #fff;
+            box-shadow: 0 0 10px #ccc;
+            font-size: 17px;
+        }
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+        th {
+            background-color: #3685b0;
+            color: white;
+        }
+        .info img {
+            width: 120px;
+            margin: 5px;
+            border-radius: 8px;
+        }
+        #roomBookingForm {
+            display: none;
+            margin: 30px auto;
+            width: 80%;
+            background-color: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px #ccc;
+            border-radius: 10px;
+        }
+        input[type="text"], input[type="tel"], input[type="email"], input[type="date"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #188ac7;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+  .back-button:hover {
+    background-color: #2980b9; 
+  }
+    </style>
+</head>
+<body>  
+  <h1> نقدم عروض لقاعات الافراح والمناسبات</h1>
+
+<table>
+    <thead>
+        <tr>
+            <th>اختيار</th>
+            <th>القاعة</th>
+            <th>الخدمات</th>
+            <th>السعر</th>
+            <th>صور</th>
+        </tr>
+    </thead>
+    <tbody>
+        
+        <tr>
+            <td><input type="radio" name="room" onclick="selectRoom(this)"></td>
+            <td>قاعة الجمال </td>
+            <td> بوفيه عصائر طبيعية , مطعم بوفيه , فريق تزيين طاولات , كورنر هدايا عطورات </td>
+            <td> ل.س 90000000 </td>
+            <td class="info">
+                <img src="images/قاعة الجمال.jpg" alt=" قاعة الجمال">
+                <img src="images/كورنر عطورات.jpg" alt=" كورنر عطورات  ">
+                
+            </td>
+        </tr>
+
+        <tr>
+            <td><input type="radio" name="room" onclick="selectRoom(this)"></td>
+            <td>قاعة الياقوت</td>
+            <td>    مطعم بوفيه , غرفة مزينة لتجهيزات العروس ,  10 حجوزات غرف في الطابق الاول في فندق الجمال , فريق خدمات خاصة</td>
+     
+            <td> ل.س 70000000</td>
+            <td class="info">  
+                <img src="images/قاعة الياقوت.jpg" alt=" قاعة الياقوت ">
+                <img src="images/غرفة العروس.jpg" alt="غرفة العروس ">
+                 
+                 
+                
+            </td>
+        </tr>
+      
+        <tr>
+            <td><input type="radio" name="room" onclick="selectRoom(this)"></td>
+            <td>قاعة الجمال </td>
+            <td>   بوفيه مطعم , جلسة تصوير للعروس والعريس ,  كيك ل 400 شخص    , كورنر عطورات  </td>
+            <td> ل.س 85000000</td>
+            <td class="info">
+                <img src="images/قاعة الجمال.jpg" alt="قاعة الجمال ">
+                <img src="images/كيك.jpg" alt="كيك">
+            </td>
+        </tr>
+
+        
+        <tr>
+            <td><input type="radio" name="room" onclick="selectRoom(this)"></td>
+            <td> قاعة الياقوت</td>
+            <td>   مطعم بوفيه وعصائر , اضواء ليزرية ونارية ,  سوبت ثلاثة ايام للعرسان مع سيارة ليموزين , العاب  للاطفال مع مرافقات , كيك ل 300 شخص </td>
+            <td>ل.س 89000000</td>
+            <td class="info">
+                <img src="images/قاعة الياقوت.jpg" alt="قاعة الياقوت">
+                <img src="images/سويت عائلي.jpg" alt="سويت عائلي ">
+            </td>
+        </tr>
+        
+
+        
+    </tbody>
+</table>
+
+<div id="roomBookingForm">
+    <h2>طلب حجز </h2>
+    <form onsubmit="submitRoomBooking(event)">
+        <div>
+            <label>الاسم الكامل:</label>
+            <input type="text" name="name" required />
+        </div>
+
+        <div>
+            <label>رقم الهاتف:</label>
+            <input type="tel" name="phone" required />
+        </div>
+
+        <div>
+            <label>البريد الإلكتروني:</label>
+            <input type="email" name="email" required />
+        </div>
+
+        <div>
+            <label>الغرفة المختارة:</label>
+            <input type="text" id="selectedRoom" name="room" readonly />
+        </div>
+
+        <div>
+            <label>تاريخ الوصول:</label>
+            <input type="date" name="checkin" required />
+        </div>
+
+        <div>
+            <label>تاريخ المغادرة:</label>
+            <input type="date" name="checkout" required />
+        </div>
+
+        <button type="submit">احجز الآن</button>
+    </form>
+</div>
+
+<script>
+    function selectRoom(radio) {
+        const row = radio.closest('tr');
+        const roomNumber = row.children[1].textContent;
+        document.getElementById('selectedRoom').value = roomNumber;
+        document.getElementById('roomBookingForm').style.display = 'block';
+    }
+
+    function submitRoomBooking(event) {
+        event.preventDefault();
+        const form = event.target;
+        
+        const bookingData = {
+            fullName: form.querySelector('input[name="name"]').value,
+            phone: form.querySelector('input[name="phone"]').value,
+            email: form.querySelector('input[name="email"]').value,
+            hallName: form.querySelector('input[name="room"]').value,
+            eventDate: form.querySelector('input[name="checkin"]').value,
+            numberOfGuests: 100,
+            eventType: 'عرس'
+        };
+        
+        fetch('http://localhost:5000/api/events/bookings', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(bookingData)
+        })
+        .then(res => res.json())
+        .then(data => {
+            alert("تم إرسال طلب الحجز بنجاح! سنتواصل معك قريبًا.");
+            form.reset();
+            document.getElementById('roomBookingForm').style.display = 'none';
+        })
+        .catch(err => alert("خطأ: " + err.message));
+    }
+</script>
+
+
+
+
+
+
+
+
+  <a href="hotel.html"><button>عودة</button></a>
+</body>
+</html>

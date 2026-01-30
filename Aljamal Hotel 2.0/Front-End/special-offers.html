@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>عروض خاصة </title>
+  <style>
+    
+    body { font-family: 'Segoe UI'; padding: 20px; background-color: #f9f9f9; direction: rtl; }
+    h1 { color: #188ac7; }
+  </style>
+</head>
+<body>
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>حجز غرف الفندق</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f4f4;
+            direction: rtl;
+            padding: 20px;
+            background-color: #e2e7eb;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        table {
+            width: 95%;
+            margin: auto;
+            border-collapse: collapse;
+            background-color: #fff;
+            box-shadow: 0 0 10px #ccc;
+            font-size: 17px;
+        }
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+        th {
+            background-color: #3685b0;
+            color: white;
+        }
+        .info img {
+            width: 120px;
+            margin: 5px;
+            border-radius: 8px;
+        }
+        #roomBookingForm {
+            display: none;
+            margin: 30px auto;
+            width: 80%;
+            background-color: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px #ccc;
+            border-radius: 10px;
+        }
+        input[type="text"], input[type="tel"], input[type="email"], input[type="date"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #188ac7;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button {
+  background-color: #2a8292;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+}
+
+button:hover {
+  box-shadow: 0 0 15px #2a8292;
+}
+
+    </style>
+</head>
+<body>
+
+<h1>العروض المتوفرة</h1>
+
+<table>
+    <thead>
+        <tr>
+            <th>اختيار</th>
+            <th>الفئة</th>
+            <th>الخدمات</th>
+            <th>السعر</th>
+            <th>صور</th>
+        </tr>
+    </thead>
+    <tbody>
+        
+        <tr>
+            <td><input type="radio" name="room" onclick="selectRoom(this)"></td>
+            <td>سياحية عادية</td>
+            <td>افطار ، خصم 50% على مكان العناية والسبا </td>
+            <td> ل.س / شهر 900000</td>
+            <td class="info">
+                <img src="images/غرف سياحية مفردة.jpg" alt="غرفة سياحية">
+                <img src="images/افطار.jpg" alt="افطار">
+            </td>
+        </tr>
+
+        <tr>
+            <td><input type="radio" name="room" onclick="selectRoom(this)"></td>
+            <td>  سياحية مزدوجة</td>
+            <td>  جاكوزي،  خدمة ذاتية الى غرفتك  </td>
+            <td> ل.س / شهر 1500000</td>
+            <td class="info">
+                <img src="images/غرف سياحية مزدوجة.jpg" alt="غرفة مزدوجة ">
+                <img src="images/جاكوزي.jpg" alt="جاكوزي ">
+            </td>
+        </tr>
+      
+        <tr>
+            <td><input type="radio" name="room" onclick="selectRoom(this)"></td>
+            <td>اقتصادية مفردة</td>
+            <td>   اشتراك مجاني لصالة الرياضة ، إفطار </td>
+            <td> ل.س / شهر 800000</td>
+            <td class="info">
+                <img src="images/غرفة اقتصادية.jpg" alt="غرفة اقتصادية">
+                <img src="images/افطار.jpg" alt="إفطار">
+            </td>
+        </tr>
+
+        
+        <tr>
+            <td><input type="radio" name="room" onclick="selectRoom(this)"></td>
+            <td> رجال أعمال</td>
+            <td>  قاعة اجتماعات، سويت فاخر </td>
+            <td> ل.س / شهر 2000000</td>
+            <td class="info">
+                <img src="images/سويت فاخر.jpg" alt="جناح أعمال">
+                <img src="images/قاعات اجتماعات ومؤتمرات.jpg" alt="قاعة اجتماعات">
+            </td>
+        </tr>
+        
+
+        
+        <tr>
+            <td><input type="radio" name="room" onclick="selectRoom(this)"></td>
+            <td>سويت عائلي</td>
+            <td>غرفة اطفال مرفقة، خدمة ذاتية، إفطار عائلي</td>
+            <td> ل.س / شهر 1700000</td>
+            <td class="info">
+                <img src="images/سويت عائلي.jpg" alt="سويت عائلي">
+                <img src="images/غرف اطفال.jpg" alt=" غرفة اطفال">
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+
+<div id="roomBookingForm">
+    <h2>طلب حجز الغرفة</h2>
+    <form onsubmit="submitRoomBooking(event)">
+        <div>
+            <label>الاسم الكامل:</label>
+            <input type="text" name="name" required />
+        </div>
+
+        <div>
+            <label>رقم الهاتف:</label>
+            <input type="tel" name="phone" required />
+        </div>
+
+        <div>
+            <label>البريد الإلكتروني:</label>
+            <input type="email" name="email" required />
+        </div>
+
+        <div>
+            <label>الغرفة المختارة:</label>
+            <input type="text" id="selectedRoom" name="room" readonly />
+        </div>
+
+        <div>
+            <label>تاريخ الوصول:</label>
+            <input type="date" name="checkin" required />
+        </div>
+
+        <div>
+            <label>تاريخ المغادرة:</label>
+            <input type="date" name="checkout" required />
+        </div>
+
+        <button type="submit">احجز الآن</button>
+    </form>
+</div>
+
+<script>
+    function selectRoom(radio) {
+        const row = radio.closest('tr');
+        const roomNumber = row.children[1].textContent;
+        document.getElementById('selectedRoom').value = roomNumber;
+        document.getElementById('roomBookingForm').style.display = 'block';
+    }
+
+    function submitRoomBooking(event) {
+        event.preventDefault();
+        const form = event.target;
+        
+        const bookingData = {
+            fullName: form.querySelector('input[name="name"]').value,
+            phone: form.querySelector('input[name="phone"]').value,
+            email: form.querySelector('input[name="email"]').value,
+            roomCategory: form.querySelector('input[name="room"]').value,
+            checkInDate: form.querySelector('input[name="checkin"]').value,
+            checkOutDate: form.querySelector('input[name="checkout"]').value,
+            numberOfGuests: 1
+        };
+        
+        fetch('http://localhost:5000/api/bookings', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(bookingData)
+        })
+        .then(res => res.json())
+        .then(data => {
+            alert("تم إرسال طلب الحجز بنجاح! سنتواصل معك قريبًا.");
+            form.reset();
+            document.getElementById('roomBookingForm').style.display = 'none';
+        })
+        .catch(err => alert("خطأ: " + err.message));
+    }
+</script>
+
+</body>
+</html>
+
+
+
+
+ 
+  <a href="hotel.html"><button>عودة</button></a>
+</body>
+</html>

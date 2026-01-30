@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+
+  <title>فندق الجمال</title>
+  <link rel="stylesheet" href="hotel.css">
+</head>
+  <style>
+    
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f5f5f5;
+      direction: rtl;
+    }
+    .fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+    header {
+      
+      background-color: #2a8292f3;
+      
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #41a7a5c0;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    
+    .hotel-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 30px auto;
+      max-width: 1200px;
+    }
+
+    .hotel-card {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin: 15px;
+      width: 300px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .hotel-card:hover {
+      transform: scale(1.03);
+    }
+
+    .hotel-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .hotel-card .info {
+      padding: 15px;
+    }
+
+    .hotel-card .info h3 {
+      margin: 0;
+      color: #3266ae;
+    }
+
+    .hotel-card .info p {
+      margin: 5px 0;
+      color: #555;
+    }
+
+    .discover-section {
+      text-align: center;
+      padding: 40px 20px;
+      background-color: #f0f8ff;
+    }
+
+    .services-grid {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .service-card {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      width: 280px;
+      transition: transform 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .service-card h3 {
+      color: #003580;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: #555;
+      font-size: 0.95rem;
+    }
+    button {
+  background-color: #2a8292;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+}
+
+button:hover {
+  box-shadow: 0 0 15px #2a8292;
+}
+.destination-card img {
+  transition: transform 0.4s ease;
+}
+
+.destination-card:hover img {
+  transform: scale(1.05);
+}
+header {
+  background: linear-gradient(-45deg, #3ab3c8, #3b8d8b, #1b7e8f, #1a6665);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+    
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>احجز إقامتك الآن في فندق الجمال واستمتع بالرحلة</h1>
+  </header>
+
+  <nav>
+    <a href="#section1">خدمات مميزة</a>
+    <a href="#section2">عروض خاصة</a>
+    <a href="#section3">خدماتنا</a>
+    <a href="#section4">تواصل معنا</a>
+  </nav>
+
+<div class="promo-banner">
+  <div class="overlay-text">
+   اكتشف أفضل العروض في فندقنا
+  </div>
+</div>
+
+    
+  </div>
+
+  <div class="discover-section">
+
+
+   <div class="discover-section">
+      <h2>الخدمات المتوفرة في فندق الجمال</h2>
+   </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>خدمة الغرف </h3>
+        <p>استمتع بخدمات غرف متنوعة على مدار اليوم </p>
+        <a href="room-service.html"> <button>المزيد</button></a>
+      </div>
+
+
+      <div class="service-card">
+        <h3>عروض خاصة  </h3>
+        <p>    عروضنا موسمية تتجدد باستمرار اضغط لمعرفة المزيد</p>
+        <a href="special-offers.html"><button>المزيد</button></a>
+      </div>
+      
+    
+    
+      <div class="service-card">
+        <h3> قاعات مناسبات </h3>
+        <p>نقدم خدمات للمناسبات  : صالة اعراس _ مطعم _ خدمات اخرى </p>
+       
+        <a href="event-halls.html"><button>المزيد</button></a>
+
+      </div>
+    </div>
+  </div>
+  
+<section class="popular-destinations">
+  <h2>وجهات رائجة</h2>
+  <div class="destination-grid">
+    <div class="destination-card">
+      <img src="images/ماليزيا.jpg" alt="ماليزيا">
+      <h3>ماليزيا</h3>
+    </div>
+    <div class="destination-card">
+      <img src="images/اسطنبول.jpg" alt="اسطنبول">
+      <h3>اسطنبول</h3>
+    </div>
+    <div class="destination-card">
+      <img src="images/السعودية.jpg" alt="السعودية">
+      <h3>السعودية</h3>
+    </div>
+    <div class="destination-card">
+      <img src="images/جزر المالديف.jpg" alt="جزر المالديف">
+      <h3>جزر المالديف</h3>
+    </div>
+  </div>
+</section>
+
+
+<div class="services-section">
+  <div class="service-box">
+    <h2>خدماتنا</h2>
+    <p>يقدم الفندق خدمات متعددة:</p>  
+    <p>مرافقة سياحية _ تكسي _ مرافقة للاطفال _ خدمة ذاتية الى غرفتك</p>
+  </div>
+
+  <div class="service-box">
+    <h2>خدمات مميزة</h2>
+    <p>خدمات ذاتية ، واي فاي مجاني ، مسبح داخلي  ، تكسي ، خدمات رعاية خاصة بالحيوانات الأليفة</p>
+  </div>
+<div class="service-box">
+  <h2>تابعنا على مواقع التواصل:</h2>
+  <ul>
+    <li>
+      <a href="aljamalhotel" target="_blank">
+        انستغرام: aljamalhotel
+      </a>
+    </li>
+    <li>
+      <a href="aljamalhotel" target="_blank">
+        فيسبوك: aljamalhotel
+      </a>
+    </li>
+  </ul>
+</div>
+
+
+  <div class="service-box">
+    <h2>تواصل معنا</h2>
+    <form onsubmit="submitContact(event)" style="max-width: 500px; margin: 20px auto; text-align: right;">
+      <input type="text" name="fullName" placeholder="الاسم الكامل" required style="width: 100%; padding: 8px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;">
+      <input type="email" name="email" placeholder="البريد الإلكتروني" required style="width: 100%; padding: 8px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;">
+      <input type="tel" name="phone" placeholder="رقم الهاتف" required style="width: 100%; padding: 8px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;">
+      <input type="text" name="subject" placeholder="الموضوع" style="width: 100%; padding: 8px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;">
+      <textarea name="message" placeholder="رسالتك" required style="width: 100%; padding: 8px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; min-height: 100px;"></textarea>
+      <button type="submit" style="width: 100%; padding: 10px; background: #2a8292; color: white; border: none; border-radius: 5px; cursor: pointer;">إرسال الرسالة</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  const faders = document.querySelectorAll('.fade-in');
+
+  const appearOptions = {
+    threshold: 0.1
+  };
+
+  const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    });
+  }, appearOptions);
+
+  faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+  });
+
+  function submitContact(event) {
+    event.preventDefault();
+    const form = event.target;
+    
+    const contactData = {
+      fullName: form.querySelector('input[name="fullName"]').value,
+      email: form.querySelector('input[name="email"]').value,
+      phone: form.querySelector('input[name="phone"]').value,
+      subject: form.querySelector('input[name="subject"]').value,
+      message: form.querySelector('textarea[name="message"]').value
+    };
+    
+    fetch('http://localhost:5000/api/contact', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(contactData)
+    })
+    .then(res => res.json())
+    .then(data => {
+      alert("شكراً لك! تم إرسال رسالتك بنجاح سنتواصل معك قريباً.");
+      form.reset();
+    })
+    .catch(err => alert("خطأ: " + err.message));
+  }
+</script>
+
+
+</body>
+</html>
